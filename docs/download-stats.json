@@ -1,38 +1,38 @@
 {
   "components": {
-    "huggingFaceCommunity": 14323,
-    "huggingFaceOfficial": 5205,
-    "modelScope": 146
+    "huggingFaceCommunity": 14371,
+    "huggingFaceOfficial": 5216,
+    "modelScope": 147
   },
   "schemaVersion": 1,
   "sources": {
     "huggingFaceCommunity": {
-      "mradermacher/ExoMind-9B-GGUF": 1831,
-      "mradermacher/ExoMind-9B-i1-GGUF": 4109,
-      "mradermacher/ExoMind-GGUF": 4113,
-      "mradermacher/ExoMind-i1-GGUF": 4270
+      "mradermacher/ExoMind-9B-GGUF": 1837,
+      "mradermacher/ExoMind-9B-i1-GGUF": 4125,
+      "mradermacher/ExoMind-GGUF": 4130,
+      "mradermacher/ExoMind-i1-GGUF": 4279
     },
     "huggingFaceOfficial": {
       "AI4SGI/ExoMind": 261,
       "AI4SGI/ExoMind-9B": 183,
-      "AI4SGI/ExoMind-9B-F16-GGUF": 886,
-      "AI4SGI/ExoMind-9B-Q4_K_M-GGUF": 878,
+      "AI4SGI/ExoMind-9B-F16-GGUF": 888,
+      "AI4SGI/ExoMind-9B-Q4_K_M-GGUF": 881,
       "AI4SGI/ExoMind-9B-Q8_0-GGUF": 822,
       "AI4SGI/ExoMind-F16-GGUF": 358,
-      "AI4SGI/ExoMind-Q4_K_M-GGUF": 884,
-      "AI4SGI/ExoMind-Q8_0-GGUF": 933
+      "AI4SGI/ExoMind-Q4_K_M-GGUF": 887,
+      "AI4SGI/ExoMind-Q8_0-GGUF": 936
     },
     "modelScope": {
       "AI4SGI/ExoMind": 48,
       "AI4SGI/ExoMind-9B": 22,
       "AI4SGI/ExoMind-9B-F16-GGUF": 8,
       "AI4SGI/ExoMind-9B-Q4_K_M-GGUF": 15,
-      "AI4SGI/ExoMind-9B-Q8_0-GGUF": 18,
+      "AI4SGI/ExoMind-9B-Q8_0-GGUF": 19,
       "AI4SGI/ExoMind-F16-GGUF": 13,
       "AI4SGI/ExoMind-Q4_K_M-GGUF": 13,
       "AI4SGI/ExoMind-Q8_0-GGUF": 9
     }
   },
-  "total": 19674,
-  "updatedAt": "2026-12-18T06:33:59Z"
+  "total": 19734,
+  "updatedAt": "2026-12-19T06:11:00Z"
 }
